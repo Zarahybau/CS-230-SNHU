@@ -1,6 +1,8 @@
 # CS-230-SNHU
 Software design projects and portfolio for CS 230 at SNHU
+
 8-2 Jurnal
+
 1- Who was the client and what did they need? 
    The client was The Gaming Room, a company that had a game called Draw It or Lose It for Android devices. The company wanted to create a web-based version so more people could play it on different devices and operating systems. The game also needed to allow multiple games, teams and players at the same time, and make sure that game and team names were not repeated. 
 
